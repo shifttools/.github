@@ -1,12 +1,18 @@
 <div align="center">
 
-```text
+<table align="center">
+  <tr>
+    <td>
+<pre>
    _____ __    _ ______ ______            __
   / ___// /_  (_) __/ //_  __/___  ____  / /____
   \__ \/ __ \/ / /_/ __// / / __ \/ __ \/ / ___/
  ___/ / / / / / __/ /_ / / / /_/ / /_/ / (__  )
 /____/_/ /_/_/_/  \__//_/  \____/\____/_/____/
-```
+</pre>
+    </td>
+  </tr>
+</table>
 
 **Fast, private, browser-based utilities & calculators — no uploads, no sign-ups, no paywalls.**
 
